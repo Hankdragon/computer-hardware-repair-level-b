@@ -79,6 +79,4 @@ Public Class Form1
     Function R(ByVal i As Integer) As OvalShape
         R = ShapeContainer1.Shapes(i)
     End Function
-
-
 End Class
