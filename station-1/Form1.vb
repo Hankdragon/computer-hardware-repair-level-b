@@ -1,6 +1,6 @@
 Imports Microsoft.VisualBasic.PowerPacks
 Public Class Form1
-    Dim a, b(15), c As Integer
+    Dim a, b(20), c As Integer
 
     Private Sub Button1_Click(ByVal sender As System.Object, ByVal e As System.EventArgs) Handles Button1.Click
         a = 1 : c = 0
