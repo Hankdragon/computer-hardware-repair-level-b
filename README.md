@@ -1,5 +1,7 @@
 # 🖥️ 電腦硬體裝修乙級（術科）
 
+![IBM 704 電腦](https://app.notion.com/images/page-cover/nasa_ibm_type_704.jpg)
+
 電腦硬體裝修乙級術科的準備筆記和考試範例程式。
 
 - 編輯人：羅定榮
